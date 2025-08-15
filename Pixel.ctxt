@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Pixel
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Pixel\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=red\ green\ blue
+comment1.target=Pixel(int,\ int,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getColor()
+comment3.params=red\ green\ blue
+comment3.target=void\ setColor(int,\ int,\ int)
+numComments=4
